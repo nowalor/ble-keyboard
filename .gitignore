@@ -1,0 +1,11 @@
+node_modules
+dist
+.expo
+.expo-shared
+*.log
+
+.pnpm-store
+.DS_Store
+
+firmware/**/.pio
+firmware/**/.vscode

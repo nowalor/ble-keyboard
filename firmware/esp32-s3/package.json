@@ -1,0 +1,7 @@
+{
+  "name": "esp32-s3",
+  "private": true,
+  "scripts": {
+    "build": "platformio run"
+  }
+}

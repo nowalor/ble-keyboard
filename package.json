@@ -1,0 +1,14 @@
+{
+  "name": "poc-ble-keyboard",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "ci": "pnpm -r ci && pnpm firmware:build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "format": "pnpm -r format",
+    "firmware:build": "pnpm --dir firmware/esp32-s3 build",
+    "spec:check": "bash scripts/verify-spec-sync.sh"
+  }
+}
